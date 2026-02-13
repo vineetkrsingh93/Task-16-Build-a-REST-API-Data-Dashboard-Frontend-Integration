@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>API Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>Users Dashboard</h2>
+  <input id="search" placeholder="Search user...">
+</header>
+
+<div class="controls">
+  <select id="sort">
+    <option value="">Sort</option>
+    <option value="name">Name</option>
+    <option value="city">City</option>
+  </select>
+</div>
+
+<div id="loader"><div class="spinner"></div></div>
+<div id="error"></div>
+
+<div id="grid"></div>
+
+<div class="pagination">
+  <button onclick="prev()">Prev</button>
+  <span id="page"></span>
+  <button onclick="next()">Next</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
